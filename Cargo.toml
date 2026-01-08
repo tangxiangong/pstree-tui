@@ -1,0 +1,16 @@
+[package]
+name = "pstree-tui"
+description = "A TUI for displaying process trees"
+license = "MIT OR Apache-2.0"
+authors = ["tangxiangong <tangxiangong@gmail.com>"]
+repository = "https://github.com/tangxiangong/pstree-tui"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4.5", features = ["derive"] }
+crossterm = "0.29"
+indextree = "4.7"
+ratatui = "0.30"
+sysinfo = "0.37"
